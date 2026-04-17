@@ -30,28 +30,43 @@
     </header>
 
     <section class="summary-grid">
-      <article class="summary-card card">
-        <span class="label">Salário</span>
+      <article class="summary-card card salary">
+        <div class="summary-head">
+          <span class="label">Salário</span>
+          <span class="summary-icon">$</span>
+        </div>
         <strong id="salaryDisplay">R$ 0,00</strong>
       </article>
 
-      <article class="summary-card card">
-        <span class="label">Total gasto</span>
+      <article class="summary-card card spent">
+        <div class="summary-head">
+          <span class="label">Total gasto</span>
+          <span class="summary-icon">-</span>
+        </div>
         <strong id="totalExpensesDisplay" class="danger">R$ 0,00</strong>
       </article>
 
-      <article class="summary-card card">
-        <span class="label">Total pago</span>
+      <article class="summary-card card paid">
+        <div class="summary-head">
+          <span class="label">Total pago</span>
+          <span class="summary-icon">OK</span>
+        </div>
         <strong id="paidDisplay">R$ 0,00</strong>
       </article>
 
-      <article class="summary-card card">
-        <span class="label">Total pendente</span>
+      <article class="summary-card card pending">
+        <div class="summary-head">
+          <span class="label">Total pendente</span>
+          <span class="summary-icon">!</span>
+        </div>
         <strong id="pendingDisplay" class="warning">R$ 0,00</strong>
       </article>
 
-      <article class="summary-card card balance-card">
-        <span class="label">Saldo restante</span>
+      <article class="summary-card card balance-card balance">
+        <div class="summary-head">
+          <span class="label">Saldo restante</span>
+          <span class="summary-icon">=</span>
+        </div>
         <strong id="balanceDisplay">R$ 0,00</strong>
         <small id="balanceAlert" class="hidden">Saldo negativo! Revise suas despesas.</small>
       </article>
@@ -109,7 +124,7 @@
       </div>
 
       <ul id="expensesList" class="expenses-list"></ul>
-      <p id="emptyState" class="empty-state">Nenhuma conta cadastrada ainda.</p>
+      <p id="emptyState" class="empty-state"><span class="empty-icon">+</span>Nenhuma conta cadastrada ainda. Adicione sua primeira despesa para comecar.</p>
     </section>
   </main>
   <div id="toastContainer" class="toast-container" aria-live="polite"></div>
